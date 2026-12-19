@@ -1,11 +1,11 @@
 # Virtual machine installation and configuration 
 
-##Project Overview 
+## Project Overview 
  This project documents the installation and configuration of Oracle Virtualbox and the deployment of an Ubuntu 24.04.4 LTS virtual machines. 
- The objectives was to buipd a Virtualised Linux environment for practical IT and cybersecurity learning.
+ The objectives was to build a Virtualised Linux environment for practical IT and cybersecurity learning.
 
 ## Tools and Technologies 
-- Oracle Vietual Box 
+- Oracle Virtual Box 
 - Ubuntu 24.04.4 LTS 
 - Virtulisation Technology 
 - Linux Operating System 
@@ -26,7 +26,7 @@
 5. Configured the Virtual network adapter using NAT.
 6. Attached the Ubuntu ISO image. 
 7. Completed the Ubuntu installation. 
-8. Verified Successful installation and booted the VM.
+8. Verified successful installation and booted the VM.
 
 ## Cybersecurity Relevance 
 This environment provides a foundation for: 
