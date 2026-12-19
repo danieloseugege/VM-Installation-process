@@ -1,5 +1,5 @@
 # Virtual machine installation and configuration 
-up
+
 ##Project Overview 
  This project documents the installation and configuration of Oracle Virtualbox and the deployment of an Ubuntu 24.04.4 LTS virtual machines. 
  The objectives was to buipd a Virtualised Linux environment for practical IT and cybersecurity learning.
